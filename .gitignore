@@ -1,0 +1,11 @@
+@"
+node_modules/
+.env
+.env.*
+dist/
+build/
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore
+git init
+git branch -M main
+git status
